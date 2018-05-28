@@ -1,7 +1,3 @@
-Tutoriales                   Referencia de CSS                Contacto
-Noticias                     Obsequios
-Freebies                     Colectivo                        Acerca de
-
-
+Contacto                               Dirección                                Acerca De        
                                                                                                   by andreMinín
 
