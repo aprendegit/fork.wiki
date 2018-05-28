@@ -1,3 +1,3 @@
-Contacto                               Dirección                                Acerca De        
+Contacto ||                              Dirección  ||                              Acerca De  ||      
                                                                                                   by andreMinín
 
